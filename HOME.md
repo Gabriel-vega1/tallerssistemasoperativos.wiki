@@ -98,3 +98,9 @@ Sirve de base para todo lo que viene después:
 - Silberschatz – *Operating System Concepts*
 - Tanenbaum – *Modern Operating Systems*
 - Documentación oficial de Linux, Windows y PowerShell
+
+---
+
+## Tarea 983: X11, GNOME, KDE y XFCE
+
+Consulta la [investigación sobre X11 y los entornos de escritorio](Tarea-983-X11-GNOME-KDE-XFCE).
